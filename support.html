@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tether Companion — Support</title>
+  <style>
+    :root {
+      --navy: #0F1A2E; --amber: #D4821A; --paper: #FAF6EE;
+      --ink: #1A1208; --ink-light: #8A7B65; --card: #F0E8D8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.7; }
+    header { background: var(--navy); padding: 24px 32px; display: flex; align-items: center; gap: 12px; }
+    header .logo-ring { width: 36px; height: 36px; border: 3px solid var(--amber); border-radius: 50%; border-right-color: transparent; border-bottom-color: var(--amber); transform: rotate(-40deg); flex-shrink: 0; }
+    header h1 { color: #fff; font-size: 1.25rem; font-weight: 600; }
+    header .tagline { color: rgba(255,255,255,0.45); font-size: 0.8rem; margin-top: 2px; }
+    nav { background: var(--card); border-bottom: 1px solid rgba(26,18,8,0.08); display: flex; }
+    nav a { padding: 14px 24px; text-decoration: none; color: var(--ink-light); font-size: 0.9rem; border-bottom: 2px solid transparent; }
+    nav a.active, nav a:hover { color: var(--amber); border-bottom-color: var(--amber); }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    h2 { font-size: 2rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .subtitle { color: var(--ink-light); margin-bottom: 40px; font-size: 0.95rem; }
+    .card { background: var(--card); border-radius: 14px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(26,18,8,0.06); }
+    .card h3 { font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+    .card p, .card li { color: var(--ink-light); font-size: 0.925rem; }
+    .card ul { padding-left: 20px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+    .cta { display: inline-block; background: var(--amber); color: #fff; padding: 12px 24px; border-radius: 100px; text-decoration: none; font-weight: 600; font-size: 0.95rem; margin-top: 16px; }
+    footer { background: var(--navy); color: rgba(255,255,255,0.35); text-align: center; padding: 24px; font-size: 0.8rem; }
+    footer a { color: var(--amber); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-ring"></div>
+  <div>
+    <h1>Tether Companion</h1>
+    <div class="tagline">your accountability companion</div>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">Privacy Policy</a>
+  <a href="support.html" class="active">Support</a>
+</nav>
+
+<main>
+  <h2>Support</h2>
+  <p class="subtitle">We're a solo-built app — but we care about getting it right for you.</p>
+
+  <div class="card">
+    <h3>Apple Intelligence not available</h3>
+    <p>Tether's companion requires Apple Intelligence (iOS 18.1+). To enable it:</p>
+    <ul>
+      <li>Go to Settings → Apple Intelligence &amp; Siri</li>
+      <li>Turn on Apple Intelligence</li>
+      <li>Make sure your device language is set to English (US)</li>
+      <li>Supported devices: iPhone 15 Pro / Pro Max, or any iPhone 16</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Subscriptions &amp; billing</h3>
+    <p>Tether Pro subscriptions are managed entirely by Apple. To manage or cancel:</p>
+    <ul>
+      <li>Settings → [your name] → Subscriptions</li>
+      <li>Find "Tether Companion" and tap to manage</li>
+    </ul>
+    <p style="margin-top:10px;">For billing disputes, please contact Apple Support directly as we don't process payments.</p>
+  </div>
+
+  <div class="card">
+    <h3>Deleting your data</h3>
+    <p>All Tether data lives on your device. To delete everything, simply delete the app from your iPhone. There are no servers to wipe — your data exists only in your hands.</p>
+  </div>
+
+  <div class="card">
+    <h3>Get in touch</h3>
+    <p>Have a bug report, feature request, or just want to say hi? We'd love to hear from you.</p>
+    <a href="mailto:anulfito1991@gmail.com" class="cta">Email Support</a>
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 Tether Companion &nbsp;·&nbsp;
+  <a href="index.html">Privacy Policy</a>
+</footer>
+
+</body>
+</html>
