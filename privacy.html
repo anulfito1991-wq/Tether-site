@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tether Companion — Privacy Policy</title>
+  <style>
+    :root {
+      --navy: #0F1A2E;
+      --amber: #D4821A;
+      --paper: #FAF6EE;
+      --ink: #1A1208;
+      --ink-light: #8A7B65;
+      --card: #F0E8D8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--navy);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    header .logo-ring {
+      width: 36px; height: 36px;
+      border: 3px solid var(--amber);
+      border-radius: 50%;
+      border-right-color: transparent;
+      border-bottom-color: var(--amber);
+      transform: rotate(-40deg);
+      flex-shrink: 0;
+    }
+    header h1 {
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    header .tagline {
+      color: rgba(255,255,255,0.45);
+      font-size: 0.8rem;
+      margin-top: 2px;
+    }
+    nav {
+      background: var(--card);
+      border-bottom: 1px solid rgba(26,18,8,0.08);
+      display: flex;
+      gap: 0;
+    }
+    nav a {
+      padding: 14px 24px;
+      text-decoration: none;
+      color: var(--ink-light);
+      font-size: 0.9rem;
+      transition: color 0.15s;
+      border-bottom: 2px solid transparent;
+    }
+    nav a.active, nav a:hover {
+      color: var(--amber);
+      border-bottom-color: var(--amber);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--ink-light);
+      margin-bottom: 40px;
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(26,18,8,0.06);
+    }
+    .card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card h3 .icon {
+      color: var(--amber);
+      font-size: 1.1rem;
+    }
+    .card p, .card li {
+      color: var(--ink-light);
+      font-size: 0.925rem;
+      line-height: 1.7;
+    }
+    .card ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+    .card li { margin-bottom: 4px; }
+    .highlight {
+      background: rgba(212,130,26,0.10);
+      border-left: 3px solid var(--amber);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: var(--ink);
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .updated {
+      font-size: 0.8rem;
+      color: var(--ink-light);
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(26,18,8,0.08);
+    }
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.35);
+      text-align: center;
+      padding: 24px;
+      font-size: 0.8rem;
+    }
+    footer a { color: var(--amber); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-ring"></div>
+  <div>
+    <h1>Tether Companion</h1>
+    <div class="tagline">your accountability companion</div>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html" class="active">Privacy Policy</a>
+  <a href="support.html">Support</a>
+</nav>
+
+<main>
+  <h2>Privacy Policy</h2>
+  <p class="subtitle">Simple and honest — because your personal journey stays on your device.</p>
+
+  <div class="highlight">
+    Tether stores all of your data on your device only. Nothing you share with your companion is ever sent to a server, sold, or accessed by anyone other than you.
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">🔒</span> Data we collect</h3>
+    <p>Tether collects <strong>no data</strong> from you. The app does not connect to external servers for its core functionality.</p>
+    <p style="margin-top:10px;">Everything you enter — your name, your goals, your check-in responses, and your conversation with your companion — is stored locally on your iPhone using Apple's SwiftData framework.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">🧠</span> AI processing</h3>
+    <p>Tether uses <strong>Apple Intelligence</strong> (on-device Foundation Models) to power your companion conversations. This means:</p>
+    <ul>
+      <li>All AI inference runs locally on your device</li>
+      <li>Your conversation text never leaves your iPhone</li>
+      <li>No third-party AI provider processes your data</li>
+      <li>Requires iOS 18.1+ with Apple Intelligence enabled</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">📊</span> Analytics & advertising</h3>
+    <p>Tether does not use any third-party analytics SDKs, advertising networks, or tracking frameworks. There are no ads in the app.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">🍎</span> Apple services</h3>
+    <p>If you purchase a Tether Pro subscription, the transaction is processed entirely by Apple through the App Store. Tether never sees your payment information. Apple's privacy policy governs those transactions.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">👤</span> Your rights</h3>
+    <p>Because all data is stored on your device:</p>
+    <ul>
+      <li>You can delete all app data at any time by deleting the app</li>
+      <li>There is no account to close — nothing is stored on our servers</li>
+      <li>We have no ability to access, modify, or delete your data</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">🚨</span> Crisis safety</h3>
+    <p>Tether includes a safety layer that may recognize language indicating distress and surface emergency resources (such as the 988 Suicide &amp; Crisis Lifeline). This detection runs entirely on-device. No data is transmitted as part of this feature.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="icon">✉️</span> Contact</h3>
+    <p>Questions about this policy? Email us at <a href="mailto:anulfito1991@gmail.com" style="color:var(--amber);">anulfito1991@gmail.com</a></p>
+  </div>
+
+  <p class="updated">Last updated: May 26, 2026 · Effective immediately</p>
+</main>
+
+<footer>
+  &copy; 2026 Tether Companion &nbsp;·&nbsp;
+  <a href="mailto:anulfito1991@gmail.com">Contact</a>
+</footer>
+
+</body>
+</html>
